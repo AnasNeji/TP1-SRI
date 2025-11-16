@@ -1,0 +1,43 @@
+{
+  "settings": {
+    "analysis": {
+      "filter": {
+        "french_elision": {
+          "type": "elision",
+          "articles_case": true,
+          "articles": [
+            "l", "m", "t", "qu", "n", "s", "j", "d",
+            "c", "jusqu", "quoiqu", "lorsqu", "puisqu"
+          ]
+        },
+        "french_stemmer": {
+          "type": "stemmer",
+          "language": "light_french"
+        },
+        "french_stop": {
+          "type": "stop",
+          "stopwords": "_french_"
+        }
+      },
+      "analyzer": {
+        "my_french_analyzer": {
+          "tokenizer": "standard",
+          "filter": [
+            "lowercase",
+            "french_elision",
+            "french_stop",
+            "french_stemmer"
+          ]
+        }
+      }
+    }
+  },
+  "mappings": {
+    "properties": {
+      "content": {
+        "type": "text",
+        "analyzer": "my_french_analyzer"
+      }
+    }
+  }
+}

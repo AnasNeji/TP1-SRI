@@ -1,0 +1,10 @@
+{
+  "plain_size_bytes": 3056,
+  "compressed_size_bytes": 2370,
+  "avg_add_ms_naive": 0.3065919999698963,
+  "avg_del_ms_naive": 0.3295479999451345,
+  "buffer_merge_time_s": 0.00018250000039188308,
+  "time_serial_s": 0.00017529999968246557,
+  "time_parallel_2_s": 0.1888533000001189,
+  "time_parallel_4_s": 0.15911090000008699
+}
